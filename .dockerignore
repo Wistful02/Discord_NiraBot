@@ -1,0 +1,12 @@
+.git/
+.github/
+database/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env*
+discord.log
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+UPDATES.md

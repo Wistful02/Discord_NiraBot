@@ -1,0 +1,9 @@
+aiohttp
+aiosqlite
+discord.py==2.7.1
+davey
+openai
+PyNaCl
+python-dotenv
+yt-dlp
+discord.py[voice]
